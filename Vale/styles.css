@@ -1,0 +1,18 @@
+:root{--bg:#fff5f7;--card:#fff;--accent:#e11d48;--muted:#7a4b52}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#ffeef2,#fff5f7);font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#3b2b2b}
+.card{width:920px;max-width:94%;background:var(--card);padding:28px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,0.08);text-align:center}
+.title{margin:0;font-size:2rem;letter-spacing:0.2px}
+.subtitle{margin:8px 0 18px;color:var(--muted)}
+.center{display:flex;justify-content:center;margin:12px 0}
+.heart{font-size:6rem;color:var(--accent);line-height:1;display:inline-block;transform-origin:center;animation:pulse 1s infinite ease-in-out;text-shadow:0 6px 18px rgba(225,29,72,0.25)}
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.14)}100%{transform:scale(1)}}
+.photos{display:flex;gap:20px;justify-content:center;margin-top:18px}
+.photo-block{width:260px;max-width:42%;text-align:left}
+.file-label{display:block;font-weight:600;margin-bottom:8px}
+.photo-block input[type=file]{display:block;margin-bottom:8px}
+.preview{width:100%;height:260px;background:linear-gradient(180deg,#ffeef2,#fff);border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;border:2px dashed rgba(0,0,0,0.06)}
+.preview img{width:100%;height:100%;object-fit:cover;display:block}
+.note{margin-top:18px;color:#6b5458;font-size:0.95rem}
+@media (max-width:720px){.photos{flex-direction:column}.photo-block{max-width:100%;width:100%}.heart{font-size:5rem}}
